@@ -17,6 +17,26 @@ A RAG-based document question answering system built using:
 - FastAPI backend
 - Streamlit frontend
 
+## Architecture
+
+PDF Documents
+→ LangChain Loader
+→ Text Chunking
+→ HuggingFace Embeddings
+→ ChromaDB Vector Store
+→ Retriever
+→ Llama 3 (Ollama)
+→ Streamlit UI
+
+## Prerequisites
+
+- Python 3.10+
+- Ollama installed locally
+- Llama 3 model downloaded
+
+```bash
+ollama pull llama3
+
 ## Setup
 
 ### Clone
@@ -50,3 +70,13 @@ uvicorn app.api:app --reload
 ```bash
 streamlit run ui/streamlit_app.py
 ```
+
+## Screenshots
+
+### User Query
+
+![User Query](screenshots/answer1.png)
+
+### Generated Response
+
+![Generated Response](screenshots/answer2.png)
