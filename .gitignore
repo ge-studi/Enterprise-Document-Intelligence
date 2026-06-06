@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector Database
+vectorstore/
+
+# Data files
+data/pdfs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
